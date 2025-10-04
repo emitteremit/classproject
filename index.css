@@ -1,0 +1,223 @@
+.head {
+  width: 100%;
+  max-width: 510px;
+  background-color: white;
+  height: 100vh;
+  margin: auto;
+}
+
+.porto {
+  background-color: rgb(205, 202, 202);
+}
+
+.reset {
+  margin-top: 100px;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+#myInput {
+  border: 1px solid black;
+}
+
+#myInput,
+#forgot {
+  padding: 10px;
+  width: 100%;
+  max-width: 390px;
+  border-radius: 5px;
+}
+
+#forgot {
+  border: none;
+  margin-top: 7px;
+  background-color: rgb(205, 202, 202);
+}
+
+.back,
+.send {
+  text-decoration: none;
+  color: rgb(121, 118, 118);
+  margin-top: 30px;
+}
+
+.header {
+  color: blue;
+  font-weight: 600;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.ATLASSIAN {
+  background-color: red;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 5px 1px rgb(210, 209, 209);
+  background-color: white;
+}
+
+.input1 {
+  padding: 10px;
+  width: 100%;
+  max-width: 390px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+.btnBlue {
+  background-color: blue;
+  border: none;
+  width: 100%;
+  padding: 10px 10px;
+  border-radius: 5px;
+}
+
+.allButton {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.btnWhite {
+  background-color: white;
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 10px 0px;
+}
+
+.Create {
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .ATLASSIAN {
+    box-shadow: none;
+  }
+}
+
+.navbar {
+  padding: 15px 40px;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+#design23 {
+  font-size: 80px;
+  font-weight: 500;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f9ff;
+}
+
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #f0f9ff;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+}
+
+@media (max-width: 992px) {
+  .sidebar {
+    display: none;
+  }
+  .main-content {
+    margin-left: 0;
+  }
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+}
+#design{
+  font-size: 56px;
+}
+@media (max-width:480px) {
+  #design23 {
+    font-size: 46px;
+    font-weight: 400;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+}
+@media (max-width: 767px) {
+  #design23 {
+    font-size: 50px;
+    font-weight: 500;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+}
+#Latest{
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+#Latest::-webkit-scrollbar{
+  display: none;
+}
+.fa-brands{
+  color: blue;
+  font-size: 30px !important;
+}
+.input-success-addon {
+  background-color: green;
+  border-radius: 100%;
+  width: 20px;
+  height: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-success-addon i {
+  color: white;
+  font-size: 18px;
+}
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+  position: relative;
+}
+
+.sidebar {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  width: 250px;
+  height: calc(100vh - 56px);
+  padding: 20px;
+  background-color: #f7f7f7;
+  border-right: 1px solid #ddd;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+  margin-top: 56px;
+}
+
+@media (max-width: 992px) {
+  .sidebar {
+    display: none;
+  }
+  .main-content {
+    margin-left: 0;
+    margin-top: 0;
+  }
+}

@@ -30,14 +30,33 @@
       </div>
     </div>
   </nav>
-  <nav class="d-flex justify-content-between align-items-center p-3 d-lg-none">
-    <div class="fs-4"><span style="color: #00B8FC;">Canva</span> <span style="color: black;">Design School</span></div>
-    <div>
-      <a href="#" class="me-3 text-decoration-none text-dark"><i class="bi bi-question-circle"></i></a>
+  <nav class="d-flex justify-content-between align-items-center p-3">
+    <div class="fs-4 d-md-block d-lg-none"><span style="color: #00B8FC;">Canva</span> <span style="color: black;">Design School</span></div>
+    <div class="d-flex align-items-center d-none d-md-flex d-lg-none">
       <button class="btn btn-outline-dark me-2">Log in</button>
       <button class="btn btn-primary" style="background-color: #6c5ce7;">Sign up</button>
+      <button class="btn ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasBottom" aria-controls="offcanvasBottom">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+    <div class="d-flex align-items-center d-block d-md-none">
+      <button class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasBottom" aria-controls="offcanvasBottom">
+        <i class="bi bi-list"></i>
+      </button>
     </div>
   </nav>
+  
+  <div class="offcanvas offcanvas-bottom" tabindex="-1" id="offcanvasBottom" aria-labelledby="offcanvasBottomLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasBottomLabel">Menu</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <a href="#" class="text-decoration-none text-dark"><i class="bi bi-question-circle"></i> Help</a>
+      <button class="btn btn-outline-dark w-100 mt-2">Log in</button>
+      <button class="btn btn-primary w-100 mt-2" style="background-color: #6c5ce7;">Sign up</button>
+    </div>
+  </div>
   <div class="sidebar d-lg-block">
     <div class="fs-4 mb-3"><span style="color: #00B8FC;">Canva</span> <span style="color: black;">Design School</span></div>
     <button class="btn btn-primary w-100 mb-2" style="background-color: #6c5ce7;">Sign up</button>
@@ -71,12 +90,14 @@
           </div>
         </div>
       </div>
-      <div id="Latest">
-        <button class="btn btn-info text-white">Latest & greatest</button>
-        <button class="btn btn-outline-dark">Get started</button>
-        <button class="btn btn-outline-dark">Get certified</button>
-        <button class="btn btn-outline-dark">Teach & learn</button>
-        <button class="btn btn-outline-dark">Get work done</button>
+      <div class="d-flex justify-content-center pt-4">
+        <div class="Latest d-flex gap-2" style="overflow-x: auto; flex-wrap: nowrap; max-width: 100%;">
+          <button class="btn btn-outline-dark">Latest & greatest</button>
+          <button class="btn btn-outline-dark">Get started</button>
+          <button class="btn btn-outline-dark">Get certified</button>
+          <button class="btn btn-outline-dark">Teach & learn</button>
+          <button class="btn btn-outline-dark">Get work done</button>
+        </div>
       </div>
     </div>
   </div>
